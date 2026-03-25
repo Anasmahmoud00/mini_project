@@ -80,5 +80,4 @@ docker exec namenode hadoop jar /opt/hadoop-3.2.1/share/hadoop/tools/lib/hadoop-
 docker exec namenode hdfs dfs -cat /user/student/output/reverse_index/part-*
 ```
 
----
-**Submission Date:** March 19, 2026
+
